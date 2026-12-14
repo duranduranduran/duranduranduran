@@ -1,5 +1,7 @@
 ### Hi, I'm Andres 👋
 
+![Alt Text](https://media.giphy.com/media/scZPhLqaVOM1qG4lT9/giphy.gif)
+
 Tech lead building **AI agents that sell over WhatsApp** for ecommerce businesses: catalog search, quotes, orders, payment verification and human handoff, running for 15 business tenants.
 
 **What I work on**
