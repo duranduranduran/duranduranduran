@@ -9,13 +9,13 @@ Tech lead building **AI agents that sell over WhatsApp** for ecommerce businesse
 - **Agent reliability:** tracing each wrong answer to its mechanism and fixing the class of bug. My biggest win was replacing turn-by-turn state guessing with an explicit conversation state machine, rolled out in shadow mode.
 - **Deterministic guardrails around LLMs:** stock and oversell guards, idempotent order creation, human-in-the-loop payment approval.
 - **WhatsApp Cloud API in production:** templates, the 24-hour window, Media API headers, and the difference between *accepted* and *delivered*.
-- **Frontend:** Next.js and React apps, Angular dashboards, and Three.js / React Three Fiber scenes with GSAP scroll animation.
+- **Full-stack web:** React and Next.js apps in TypeScript with Node.js APIs, Angular dashboards, and Three.js / React Three Fiber scenes with GSAP scroll animation.
 
 **Stack**
 
-Backend & AI: `Python` · `FastAPI` · `Ruby on Rails` · `PostgreSQL` · `Redis` · `Celery` · `Anthropic Claude API` · `Docker`
+Backend & AI: `Python` · `FastAPI` · `Node.js` · `Ruby on Rails` · `PostgreSQL` · `Redis` · `Celery` · `Anthropic Claude API` · `Docker`
 
-Frontend: `Next.js` · `React` · `Three.js` · `React Three Fiber` · `Angular` · `TypeScript` · `Tailwind CSS` · `GSAP`
+Frontend: `React` · `Next.js` · `TypeScript` · `Three.js` · `React Three Fiber` · `Angular` · `Tailwind CSS` · `GSAP`
 
 **Where to look**
 
